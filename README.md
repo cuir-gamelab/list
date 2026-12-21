@@ -13,7 +13,54 @@
 - [ ] تأمین سرور اختصاصی (Dedicated Server)
 - [ ] تأمین سرور مجازی (VPS)
 - [ ] سرور برای هوش مصنوعی لوکال
-- [ ] تعدادی سیستم high-end مخصوص توسعه با آنریل انجین و رندرینگ
+- [ ] تعدادی سیستم high-end مخصوص توسعه با آنریل انجین و رندرینگ:
+
+<table dir=ltr align=center>
+  <tr>
+    <td align=center>CPU</td>
+    <td align=left>Intel Core Ultra 9 4970K BFC</td>
+  </tr>
+  <tr>
+    <td align=center>Motherboard</td>
+    <td align=left>ASUS ProArt Z990-Creator WiFi</td>
+  </tr>
+  <tr>
+    <td align=center>RAM</td>
+    <td align=left>(Jan 6) صبر کنید CES 2027 لطفا تا</td>
+  </tr>
+  <tr>
+    <td align=center>GPU</td>
+    <td align=left>ASUS ROG Matrix Platinum RTX 5090</td>
+  </tr>
+  <tr>
+    <td align=center>Storage</td>
+    <td align=left>Corsair MP700 PRO XT 4TB PCIe 5.0 NVMe</td>
+  </tr>
+  <tr>
+    <td align=center>PSU</td>
+    <td align=left>Seasonic PRIME TX-1600 (ATX 3.1 Edition)</td>
+  </tr>
+  <tr>
+    <td align=center>Cooler</td>
+    <td align=left>ARCTIC Liquid Freezer III (420mm)</td>
+  </tr>
+  <tr>
+    <td align=center>Case</td>
+    <td align=left>ASUS ProArt PA602</td>
+  </tr>
+  <tr>
+    <td align=center>Monitor</td>
+    <td align=left>MSI MPG OLED 322URDX36 31.5-Inch 4K 360Hz</td>
+  </tr>
+  <tr>
+    <td align=center>Mouse</td>
+    <td align=left>Razer Basilisk V3 35K Wired</td>
+  </tr>
+  <tr>
+    <td align=center>Keyboard</td>
+    <td align=left>Razer Huntsman V2 با سویئچ قرمز Linear Optical (کم صدا)</td>
+  </tr>
+</table>
 
 *نرم‌افزار:*
 - [ ] نصب و راه‌اندازی Unreal Engine
