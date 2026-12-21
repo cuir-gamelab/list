@@ -28,8 +28,9 @@
 - [ ] ‏Dukto (برای ارسال فایل از طریق لن)
 
 *تجهیزات ذخیره‌سازی:*
-- [ ] حافظه SSD اکسترنال
-- [ ] فلش مموری (۲ عدد)
+- [ ] SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
+- [ ] HDD اکسترنال: **Seagate d2 Professional** 30TB *(حجیم‌ترین HDD تک درایو)*
+- [ ] فلش مموری: **SanDisk Extreme Pro Dual Drive** 2TB (۲ عدد)
 
 *اکانت:*
 - [ ] افزایش حجم ترافیک اینترنت
