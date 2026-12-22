@@ -76,8 +76,15 @@
 
 *اکانت:*
 - [ ] افزایش حجم ترافیک اینترنت
-- [ ] تأمین اکانت هوش مصنوعی (Ultra)
 - [ ] تأمین VPN با آی‌پی آمریکا (USA)
+- [ ] تأمین اکانت هوش مصنوعی:
+<table dir=ltr align=center>
+	<tr><td>ChatGPT Enterprise (Codex)</td></tr>
+	<tr><td>Claude Enterprise (Claude Code)</td></tr>
+	<tr><td>Grok Enterprise (Grok Build / سابق Cursor)</td></tr>
+	<tr><td>Gemini Enterprise (Antigravity)</td></tr>
+</table>
+
 <br>
 <br>
 
@@ -100,8 +107,8 @@
 - [ ] ‏Nintendo Switch 2 باندل
 
 *تجهیزات ذخیره‌سازی:*
-- [ ] SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
-- [ ] HDD اکسترنال: **Seagate d2 Professional** 30TB *(حجیم‌ترین HDD تک درایو)*
+- [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
+- [ ] ‏HDD اکسترنال: **Seagate d2 Professional** 30TB *(حجیم‌ترین HDD تک درایو)*
 - [ ] فلش مموری: **SanDisk Extreme Pro Dual Drive** 2TB (۲ عدد)
 
 
