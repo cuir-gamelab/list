@@ -99,7 +99,7 @@
 - [ ] هدست **Meta VR Glasses** : (PC VR + Standalone VR + MR)  
 &emsp;*بهار 2027 میاد و پنج برابر از Quest 3 سبک‌تر است.*
 - [ ] هدست صوتی گیمینگ: **Beyerdynamic MMX 300 PRO** (8 عدد)
-- [ ] گیم پد: **SCUF Valor Pro Wired** (8 عدد)
+- [ ] گیم پد: **Razer Wolverine V4 Tournament Edition** (8 عدد)
 - [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
 
 *کنسول‌های بازی:*
