@@ -172,12 +172,18 @@
 *اکانت:*
 - [ ] افزایش حجم ترافیک اینترنت
 - [ ] تأمین VPN با آی‌پی آمریکا (USA)
+- [ ] استارلینک
 - [ ] تأمین اکانت هوش مصنوعی:
 <table dir=ltr align=center>
-	<tr><td>ChatGPT Enterprise (Codex)</td></tr>
-	<tr><td>Claude Enterprise (Claude Code)</td></tr>
-	<tr><td>Grok Enterprise (Grok Build / سابق Cursor)</td></tr>
-	<tr><td>Gemini Enterprise (Antigravity)</td></tr>
+	<thead>
+		<tr><th>AI</th></tr>
+	</thead>
+	<tbody>
+		<tr><td>ChatGPT Enterprise (Codex)</td></tr>
+		<tr><td>Claude Enterprise (Claude Code)</td></tr>
+		<tr><td>Grok Enterprise (Grok Build / سابق Cursor)</td></tr>
+		<tr><td>Gemini Enterprise (Antigravity)</td></tr>
+	</tbody>
 </table>
 
 <br>
@@ -196,10 +202,71 @@
 - [ ] هدست صوتی گیمینگ: **Beyerdynamic MMX 300 PRO** (8 عدد)
 - [ ] گیم پد: **Razer Wolverine V4 Tournament Edition** (8 عدد)
 - [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
+- [ ] تجهیزات موشن کپچر:
+
+
+<table dir=ltr align=center>
+	<thead>
+		<tr>
+			<th colspan="2">Motion Capture</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td align=center>Optical Camera</td>
+			<td align=left>Vicon Valkyrie 60x VK26 + Active Wand + Calibration square + Shogun</td>
+		</tr>
+		<tr>
+			<td align=center>Stage</td>
+			<td align=left>20 x 15 x 6 m Rigid truss, matte flooring, no windows, matte charcoal walls</td>
+		</tr>
+		<tr>
+			<td align=center>Network</td>
+			<td align=left>SFP+ switch, 8x PoE++ switch, 8x DAC, Cat 6A shielded (F/UTP)</td>
+		</tr>
+		<tr>
+			<td align=center>Sync</td>
+			<td align=left>Vicon Lock Studio, Lockit+, 3x ACN-CL, 4x Tentacle Sync E, Genlock, timecode</td>
+		</tr>
+		<tr>
+			<td align=center>Suit</td>
+			<td align=left>MoCap Solutions Full Synth-x + headband + foot wraps + X-base markers</td>
+		</tr>
+		<tr>
+			<td align=center>Audio</td>
+			<td align=left>MixPre-10 II, 8x Tentacle Track E, 8x DPA 4060, Sennheiser MKH 50-P48</td>
+		</tr>
+		<tr>
+			<td align=center>Hand Tracking</td>
+			<td align=left>Manus Metagloves Pro</td>
+		</tr>
+		<tr>
+			<td align=center>HMC</td>
+			<td align=left>Captive Devices CoreHMC</td>
+		</tr>
+		<tr>
+			<td align=center>Markerless</td>
+			<td align=left>Vicon Vanguard + Move.ai Genesis</td>
+		</tr>
+		<tr>
+			<td align=center>Inertial Suit</td>
+			<td align=left>Xsens Link (نسبت به نوری دقتش کمتره، مناسب برای خارج استیج، پله، وسایل نقلیه)</td>
+		</tr>
+		<tr>
+			<td align=center>Virtual Camera</td>
+			<td align=left>Vicon VCam rig + iPad Pro</td>
+		</tr>
+		<tr>
+			<td align=center>Props</td>
+			<td align=left>swords, guns, shields, rigid bodies, Mocap-safe furniture, apple boxes</td>
+		</tr>
+	</tbody>
+</table>
+
 
 *کنسول‌های بازی:*
-- [ ] ‏PlayStation 5 (PS5)
-- [ ] ‏Nintendo Switch 2 باندل
+- [ ] ‏PlayStation 5 (PS5) + سه عدد کنترلر DualSense
+- [ ] ‏Nintendo Switch 2 + هفت عدد Joy-Con 2 + هشت عدد Pro Controller
 
 *تجهیزات ذخیره‌سازی:*
 - [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
