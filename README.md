@@ -10,9 +10,39 @@
 <br>
 
 *کامپیوتر:*
-- [ ] تأمین سرور اختصاصی (Dedicated Server)
+- [ ] سرور برای هوش مصنوعی لوکال _(مستقر در آزمایشگاه هوش مصنوعی)_
 - [ ] تأمین سرور مجازی (VPS)
-- [ ] سرور برای هوش مصنوعی لوکال
+- [ ] تأمین سرور اختصاصی (Dedicated Server):
+<table dir=ltr align=center>
+	<thead>
+		<tr>
+			<th colspan="2">Build Server</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td align=center>CPU</td>
+			<td align=left>2x 256C/512T AMD EPYC 9996 · 1TB L3 Cache</td>
+		</tr>
+		<tr>
+			<td align=center>Motherboard</td>
+			<td align=left>Supermicro H15DPH-NT</td>
+		</tr>
+		<tr>
+			<td align=center>RAM</td>
+			<td align=left>32× 128 GB MRDIMM-12800 Samsung M321R8GA0BB0-CQP-MR = 4 TB at 3.2 TB/s</td>
+		</tr>
+		<tr>
+			<td align=center>Storage</td>
+			<td align=left>16× 16 TB Samsung PM1763 RAID 0 PCIe Gen 6 x4 = 256 TB total  ~448 GB/s seq</td>
+		</tr>
+		<tr>
+			<td align=center>PSU</td>
+			<td align=left>2× Supermicro PWS-2K64A-1R 2600W 80+ Titanium</td>
+		</tr>
+	</tbody>
+</table>
+
 - [ ] تعدادی سیستم high-end مخصوص توسعه با آنریل انجین و رندرینگ:
 
 <table dir=ltr align=center>
@@ -125,38 +155,6 @@
 	</tbody>
 </table>
 
-<br>
-
-<table dir=ltr align=center>
-	<thead>
-		<tr>
-			<th colspan="2">Build Server</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td align=center>CPU</td>
-			<td align=left>2x 256C/512T AMD EPYC 9996 · 1TB L3 Cache</td>
-		</tr>
-		<tr>
-			<td align=center>Motherboard</td>
-			<td align=left>Supermicro H15DPH-NT</td>
-		</tr>
-		<tr>
-			<td align=center>RAM</td>
-			<td align=left>32× 128 GB MRDIMM-12800 Samsung M321R8GA0BB0-CQP-MR = 4 TB at 3.2 TB/s</td>
-		</tr>
-		<tr>
-			<td align=center>Storage</td>
-			<td align=left>16× 16 TB Samsung PM1763 RAID 0 PCIe Gen 6 x4 = 256 TB total  ~448 GB/s seq</td>
-		</tr>
-		<tr>
-			<td align=center>PSU</td>
-			<td align=left>2× Supermicro PWS-2K64A-1R 2600W 80+ Titanium</td>
-		</tr>
-	</tbody>
-</table>
-
 *نرم‌افزار:*
 - [ ] نصب و راه‌اندازی Unreal Engine
 - [ ] نصب و راه‌اندازی Unity
@@ -196,14 +194,7 @@
 تجهیزات تخصصی موردنیاز برای تحقیق، توسعه، آزمایش و ارزیابی بازی‌ها
 <br>
 
- *تجهیزات حرفه‌ای بازی:*
-- [ ] هدست **Meta VR Glasses** : (PC VR + Standalone VR + MR)  
-&emsp;*بهار 2027 میاد و پنج برابر از Quest 3 سبک‌تر است.*
-- [ ] هدست صوتی گیمینگ: **Beyerdynamic MMX 300 PRO** (8 عدد)
-- [ ] گیم پد: **Razer Wolverine V4 Tournament Edition** (8 عدد)
-- [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
-- [ ] تجهیزات موشن کپچر:
-
+_تجهیزات موشن کپچر:_
 
 <table dir=ltr align=center>
 	<thead>
@@ -263,10 +254,16 @@
 	</tbody>
 </table>
 
+ *تجهیزات حرفه‌ای بازی:*
+- [ ] هدست **Meta VR Glasses** : (PC VR + Standalone VR + MR)  
+&emsp;*بهار 2027 میاد و پنج برابر از Quest 3 سبک‌تر است.*
+- [ ] هدست صوتی گیمینگ: **Beyerdynamic MMX 300 PRO** (8 عدد)
+- [ ] گیم پد: **Razer Wolverine V4 Tournament Edition** (8 عدد)
+- [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
 
 *کنسول‌های بازی:*
-- [ ] ‏PlayStation 5 (PS5) + سه عدد کنترلر DualSense
-- [ ] ‏Nintendo Switch 2 + هفت عدد Joy-Con 2 + هشت عدد Pro Controller
+- [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink
+- [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB
 
 *تجهیزات ذخیره‌سازی:*
 - [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
