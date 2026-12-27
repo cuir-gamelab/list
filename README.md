@@ -123,7 +123,7 @@
 		</tr>
 		<tr>
 			<td align=center>GPU</td>
-			<td align=left>ASUS ROG Matrix Platinum RTX 5090</td>
+			<td align=left>NVIDIA RTX PRO 6000 Blackwell Workstation Edition</td>
 		</tr>
 		<tr>
 			<td align=center>Storage</td>
@@ -262,8 +262,8 @@ _تجهیزات موشن کپچر:_
 - [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
 
 *کنسول‌های بازی:*
-- [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink
-- [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB
+- [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink + کیت توسعه بازی
+- [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB + کیت توسعه بازی
 
 *تجهیزات ذخیره‌سازی:*
 - [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
