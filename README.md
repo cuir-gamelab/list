@@ -11,7 +11,7 @@
 
 *کامپیوتر:*
 - [ ] سرور برای هوش مصنوعی لوکال _(مستقر در آزمایشگاه هوش مصنوعی)_
-- [ ] ‏NAS _(مستقر در آزمایشگاه شبکه)_
+- [ ] ‏NAS برای بَکاپ گیری _(مستقر در آزمایشگاه شبکه)_
 - [ ] تأمین سرور مجازی (VPS)
 - [ ] تأمین سرور اختصاصی (Dedicated Server):
 <table dir=ltr align=center>
@@ -156,6 +156,8 @@
 	</tbody>
 </table>
 
+- [ ] اپل مک استودیو M5 Ultra برای خروجی گرفتن iOS
+
 *نرم‌افزار:*
 - [ ] نصب و راه‌اندازی Unreal Engine
 - [ ] نصب و راه‌اندازی Unity
@@ -163,10 +165,15 @@
 - [ ] ایجاد اکانت مرکزی (Active Directory Domain Services)
 - [ ] ایجاد ایمیل رسمی آزمایشگاه
 - [ ] ایجاد تارنمای آزمایشگاه
-- [ ] سرور GitLab داخلی
+- [ ] سرور GitLab داخلی + Lore
 - [ ] بررسی و راه‌اندازی سیستم مدیریت پروژه (PM)
 - [ ] سیستم Knowledge Base و مستندات
+- [ ] ‏SSO
+- [ ] ‏CI/CD
 - [ ] ‏Dukto (برای ارسال فایل/متن از طریق لن)
+- [ ] شبکهٔ خم سطح سازمانی / شبکه اعتماد صفر (ZTNA) برای کار هیبرید/ریموت
+- [ ] ‏Digital asset management (DAM)
+
 
 *اکانت:*
 - [ ] افزایش حجم ترافیک اینترنت
@@ -256,14 +263,17 @@ _تجهیزات موشن کپچر:_
 
  *تجهیزات حرفه‌ای بازی:*
 - [ ] هدست **Meta VR Glasses** : (PC VR + Standalone VR + MR)  
-&emsp;*بهار 2027 میاد و پنج برابر از Quest 3 سبک‌تر است.*
+			‏&emsp;*بهار 2027 میاد و پنج برابر از Quest 3 سبک‌تر است.*
 - [ ] هدست صوتی گیمینگ: **Beyerdynamic MMX 300 PRO** (8 عدد)
 - [ ] گیم پد: **Razer Wolverine V4 Tournament Edition** (8 عدد)
 - [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
+- [ ] استودیو ضبط (VO booth) و صداسازی (Foley stage)
 
 *کنسول‌های بازی:*
-- [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink + کیت توسعه بازی
-- [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB + کیت توسعه بازی
+- [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink + کیت توسعه بازی (DevKit)
+- [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB + کیت توسعه بازی (DevKit)
+- [ ] اپل iPhone 18 Pro Max 2TB
+- [ ] اندروید: ZTE nubia RedMagic 12 Pro 1TB
 
 *تجهیزات ذخیره‌سازی:*
 - [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
