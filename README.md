@@ -156,7 +156,30 @@
 	</tbody>
 </table>
 
-- [ ] اپل **Mac Studio M5 Ultra** برای خروجی گرفتن iOS
+- [ ] اپل مک استودیو برای خروجی گرفتن iOS:
+
+<table dir=ltr align=center>
+	<thead>
+		<tr>
+			<th colspan="2">Mac Studio</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td align=center>Chip</td>
+			<td align=left>M5 Ultra with 36-core CPU, 80-core GPU, and 32-core Neural Engine</td>
+		</tr>
+		<tr>
+			<td align=center>Memory</td>
+			<td align=left>512GB unified memory</td>
+		</tr>
+		<tr>
+			<td align=center>Storage</td>
+			<td align=left>16TB SSD</td>
+		</tr>
+	</tbody>
+</table>
+
 
 *نرم‌افزار:*
 - [ ] نصب و راه‌اندازی Unreal Engine
@@ -323,11 +346,11 @@ _تجهیزات موشن کپچر:_
 - [ ] پیچ گوشتی (بزرگ / کوچک)
 
 *تجهیزات رفاهی و آشپزخانه:*
+- [ ] تصفیه هوا: **Coway Airmega Mighty2**
 - [ ] چای‌ساز
 - [ ] قهوه‌ساز
 - [ ] فلاسک
 - [ ] یخچال
-- [ ] تصفیه هوا: **Coway Airmega Mighty2**
 - [ ] مایکروویو
 - [ ] تُستر
 - [ ] ‏vending machine
