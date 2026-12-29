@@ -10,10 +10,10 @@
 <br>
 
 *کامپیوتر:*
+- [ ] تأمین سرور مجازی (VPS)
 - [ ] سرور برای هوش مصنوعی لوکال _(مستقر در آزمایشگاه هوش مصنوعی)_
 - [ ] ‏NAS برای بَکاپ گیری _(مستقر در آزمایشگاه شبکه)_
-- [ ] تأمین سرور مجازی (VPS)
-- [ ] تأمین سرور اختصاصی (Dedicated Server):
+- [ ] تأمین سرور اختصاصی _(مستقر در آزمایشگاه شبکه)_:
 <table dir=ltr align=center>
 	<thead>
 		<tr>
@@ -156,7 +156,7 @@
 	</tbody>
 </table>
 
-- [ ] اپل مک استودیو M5 Ultra برای خروجی گرفتن iOS
+- [ ] اپل **Mac Studio M5 Ultra** برای خروجی گرفتن iOS
 
 *نرم‌افزار:*
 - [ ] نصب و راه‌اندازی Unreal Engine
@@ -269,11 +269,11 @@ _تجهیزات موشن کپچر:_
 - [ ] تبلت گرافیکی / قلم نوری: **Wacom Cintiq Pro 27**
 - [ ] استودیو ضبط (VO booth) و صداسازی (Foley stage)
 
-*کنسول‌های بازی:*
+*پیشانه‌های بازی:*
 - [ ] ‏**PS5 Pro** + هدست PS VR2 + سه عدد کنترلر DualSense + اس‌اس‌دی: SANDISK Optimus GX PRO 850X 8TB with Heatsink + کیت توسعه بازی (DevKit)
 - [ ] ‏دو عدد Nintendo **Switch 2** + شش عدد Joy-Con 2 + هشت عدد Pro Controller + دو عدد TeamGroup Apex SD7.1 1TB + کیت توسعه بازی (DevKit)
-- [ ] اپل iPhone 18 Pro Max 2TB
-- [ ] اندروید: ZTE nubia RedMagic 12 Pro 1TB
+- [ ] اپل **iPhone 18 Pro Max** 2TB
+- [ ] اندروید: ZTE nubia **RedMagic 12 Pro** 1TB
 
 *تجهیزات ذخیره‌سازی:*
 - [ ] ‏SSD اکسترنال: **Seagate Rugged SSD Pro5** 4TB *([سریع‌ترین](https://infogram.com/external-ssds-compared-1h0n25ojwlxgz4p) SSD دنیا)*
@@ -327,7 +327,7 @@ _تجهیزات موشن کپچر:_
 - [ ] قهوه‌ساز
 - [ ] فلاسک
 - [ ] یخچال
-- [ ] تصفیه هوا
+- [ ] تصفیه هوا: **Coway Airmega Mighty2**
 - [ ] مایکروویو
 - [ ] تُستر
 - [ ] ‏vending machine
